@@ -1,0 +1,66 @@
+section p {
+    font-size: larger;
+}
+
+h4 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+.card-title {
+    font-size: small;
+}
+
+.card-text {
+    font-size: smaller
+}
+
+.card-img-top {
+    width: 9cm;
+}
+
+.card-deck {
+    display: flex;
+    flex-direction: row;
+}
+
+.card {
+    margin-left: 0.5cm;
+    margin-right: 90px;
+}
+
+.card-one {
+    margin-top: 50px;
+    margin-left: 12.5cm;
+    border: 1px solid rgba(0, 0, 0, 0.438);
+}
+
+.card-img-top-one {
+    width: 286px;
+}
+
+.card-title {
+    padding-left: 5px;
+}
+
+.card-text {
+    padding: 5px;
+}
+
+.card-title-one {
+    font-size: small;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.requisitos>h4 {
+    color: rgb(119, 106, 255);
+    text-align: left;
+}
+
+section li {
+    font-size: small;
+}
