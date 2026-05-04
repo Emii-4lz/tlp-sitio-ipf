@@ -1,0 +1,77 @@
+h3 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+header {
+    font-size: small;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0, 0.181);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin-right: 60px;
+    padding: 5px;
+}
+
+header p {
+    margin-left: 15px;
+    margin-right: 7cm;
+}
+
+/*
+main {
+    font-size: small;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0, 0.181);
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+    padding: 15px;
+    margin-right: 60px;
+}
+*/
+.myv {
+    font-size: small;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0, 0.181);
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+    padding: 15px;
+    margin-right: 60px;
+}
+
+.historia-cabeza {
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0, 0.181);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    padding: 5px;
+    margin-right: 60px;
+    margin-bottom: 0;
+    text-align: left;
+    color: rgb(119, 106, 255);
+}
+
+.historia {
+    font-size: small;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0, 0.181);
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+    padding: 15px;
+    margin-right: 60px;
+    line-height: 20px;
+}
+
+.autoridades-cabeza {
+    margin-left: 80px;
+    margin-right: 60px;
+    text-align: left;
+    color: rgb(119, 106, 255);
+}
+
+.autoridades-cabeza>h4 {
+    text-align: left;
+}
