@@ -1,0 +1,115 @@
+main h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 5cm;
+    margin-top: 1cm;
+    border: 1px rgba(0, 0, 0, 0.158) solid;
+    background-color: rgb(243, 243, 243);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: fit-content;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    cursor: default;
+}
+
+aside h3 {
+    margin-left: 1px;
+    margin-top: 0.5cm;
+    border: none;
+    font-size: small;
+}
+
+aside a {
+    text-decoration: underline;
+    text-align: left;
+    font-size: small;
+}
+
+aside {
+    text-align: left;
+    border: 1px rgba(0, 0, 0, 0.158) solid;
+    padding: 30px;
+    background-color: rgb(243, 243, 243);
+    margin-left: 26cm;
+    padding-bottom: 1.5cm;
+    border-radius: 15px;
+    display: grid;
+    gap: 2px;
+    position: absolute;
+    top: 6.1cm;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+
+form {
+    border: 1px rgba(0, 0, 0, 0.158) solid;
+    padding: 30px;
+    background-color: rgb(243, 243, 243);
+    margin-left: 5cm;
+    margin-right: 14cm;
+    text-align: left;
+    height: auto;
+    display: grid;
+    gap: 5px;
+    border-end-end-radius: 15px;
+    border-end-start-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+label {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: small;
+}
+
+input {
+    padding: 20px;
+    border-width: 1px;
+    margin-right: 15px;
+    border-radius: 10px;
+}
+
+textarea {
+    height: 3cm;
+    border-radius: 10px;
+}
+
+.mb-3-razon>label {
+    margin-left: 2cm;
+}
+
+button {
+    margin-left: 6cm;
+    margin-right: 8cm;
+    padding: 5px;
+    text-align: right;
+    border-radius: 5px;
+    border: 1px rgba(0, 0, 0, 0.253) solid;
+    background-color: rgb(137, 255, 137);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+aside h3 {
+    color: #0066b2;
+    font-style: italic;
+}
+
+iframe {
+    padding-left: 7cm;
+    padding-top: 1cm;
+}
+
+h3 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+.horarios {
+    margin-left: 5px;
+}
